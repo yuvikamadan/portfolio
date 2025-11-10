@@ -15,6 +15,25 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Yuvika Madan",
   description: "Hobby Developer & Freelancer",
+  openGraph: {
+    title: "Yuvika Madan - Portfolio",
+    description: "Hobby Developer & Freelancer specializing in HTML, CSS, JavaScript, React, and Next.js",
+    images: [
+      {
+        url: "/preview.png",
+        width: 1200,
+        height: 1200,
+        alt: "Yuvika Madan Portfolio Preview",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Yuvika Madan - Portfolio",
+    description: "Hobby Developer & Freelancer specializing in HTML, CSS, JavaScript, React, and Next.js",
+    images: ["/preview.png"],
+  },
 };
 
 export default function RootLayout({
